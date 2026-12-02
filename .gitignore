@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 -
+# Private study tracking (personal notes)
+Learning Tracker/
