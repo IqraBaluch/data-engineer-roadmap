@@ -15,7 +15,7 @@ def frequency_count(data):
     return data_count, first_unique(data_count)
 
 
-print(frequency_count([1,1,2]))
+print(frequency_count([1,1,2,2]))
 
 
 
