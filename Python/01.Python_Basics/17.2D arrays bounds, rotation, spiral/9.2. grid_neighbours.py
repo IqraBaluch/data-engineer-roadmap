@@ -20,6 +20,6 @@ for dr,dc in directions:
 
     if new_row <0 or new_row >= len(grid) or new_col < 0 or new_col >= len(grid[0]):
         continue
-    neighbers.append(grid[new_row][new_col])
+    neighbers.append(grid[new_row][new_col]) 
 print(neighbers)
     
