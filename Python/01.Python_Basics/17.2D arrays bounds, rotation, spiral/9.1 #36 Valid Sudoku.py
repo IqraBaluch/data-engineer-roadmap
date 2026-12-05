@@ -1,5 +1,18 @@
+# LeetCode 36: Valid Sudoku
+#
+# Approach: a Sudoku board is valid when no digit repeats in any row,
+# any column, or any 3x3 box. The "." cells are empty and are skipped.
+# Each check uses a fresh set called seen: if a digit is already in
+# seen, we return False; otherwise we add it.
+#   row_ok(row)              checks one row
+#   col_ok(board, c)         checks column c
+#   box_ok(board, box_r, box_c) checks one 3x3 box
+#       box_r and box_c are the box numbers, each 0 to 2
+#       rows go from box_r * 3 up to box_r * 3 + 3 (the stop is not included)
+#       columns go from box_c * 3 up to box_c * 3 + 3
+#
 class Solution:
-    def isValidSudoku(board):
+    def isValidSudoku(self, board):
     
         # Part1: Check 1 row
         def row_ok(row):
@@ -46,30 +59,29 @@ class Solution:
 
         # Part 4: check comlumns, rows and boxes are all valid or not
 
-        def isValidSudoku(board):
-            for row in board:
-                if not row_ok(row):
-                    return False
-                
-            for c in range(9):
-                if not col_ok(board,c):
-                    return False
-                
-            for box_r in range(3):
-                for box_c in range(3):
-                    if not box_ok(board, box_r, box_c):
-                        return False
 
-            return True
-board = [
-    ["5","3","2",".","7",".",".",".","."],
-    ["6","2",".","1","9","5",".",".","."],
-    [".","9","8",".",".",".",".","6","."],
-    ["8",".",".",".","6",".",".",".","3"],
-    ["4",".",".","8",".","3",".",".","1"],
-    ["7",".",".",".","2",".",".",".","6"],
-    [".","6",".",".",".",".","2","8","."],
-    [".",".",".","4","1","9",".",".","5"],
-    [".",".",".",".","8",".",".","7","9"],
-]
-print(Solution().isValidSudoku(board))
+        for row in board:
+            if not row_ok(row):
+                return False
+            
+        for c in range(9):
+            if not col_ok(board,c):
+                return False
+            
+        for box_r in range(3):
+            for box_c in range(3):
+                if not box_ok(board, box_r, box_c):
+                    return False
+
+        return True
+
+
+# Time: O(1). Each of the three checks looks at all 81 cells once,
+#   so 3 x 81 = 243 looks, and the board is always 9x9 (a fixed size).
+#   For a general n x n board it would be O(n^2).
+# Space: O(1). Each seen set holds at most 9 digits, and only one set
+#   exists at a time.
+#
+# Slips: the "." check used r (a row number) instead of the cell;
+#   used print(False) instead of return; box_r and box_c used in
+#   the box loop before they were created; return True was inside the outer loop.
