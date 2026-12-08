@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-fundamentals-3776AB?logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Focus-Data%20Engineering-6d5dfc">
-  <img src="https://img.shields.io/badge/Topics%20done-14%20of%2018-2EA44F">
+  <img src="https://img.shields.io/badge/Topics%20done-15%20of%2018-2EA44F">
   <img src="https://img.shields.io/badge/SQL-started-336791?logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/Status-active-5eead4">
 </p>
@@ -33,8 +33,16 @@
 | 12 | collections: Counter, defaultdict, deque | ✅ Done |
 | 13 | Big-O, edge cases, dry-running, the 5-step method | ✅ Done |
 | 14 | Prefix sums and running totals | ✅ Done |
+| 15 | 2D arrays: bounds, traversal, rotation, spiral | ✅ Done |
+| 16 | Hash-map patterns: complements, grouping, two-way mappings | In progress |
+| 17 | Files, CSV, JSON, exceptions, and modules | In progress |
+| 18 | Interview strings and CSV anomaly finder | Upcoming |
 
-More topics follow: 2D arrays and hash-map patterns.
+### CSV processing drill
+
+The [Day 19 CSV script](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/1.read_csv.py>) reads sample orders, totals valid amounts by customer, and writes valid and rejected rows to separate CSV files. It handles invalid amounts and missing inputs and imports the reusable conversion helper from `utils.py`.
+
+Run the script from the Day 19 folder so it can find `0.data.csv`.
 
 ## SQL progress
 
@@ -72,4 +80,4 @@ Requires Python 3.
 ## About me
 
 Data engineer working with Microsoft Fabric using Python, PySpark and SQL.
-Profile: [github.com/IqraBaluch](https://github.com/IqraBaluch)ss
+Profile: [github.com/IqraBaluch](https://github.com/IqraBaluch)
