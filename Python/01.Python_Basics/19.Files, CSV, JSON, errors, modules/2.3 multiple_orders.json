@@ -1,0 +1,4 @@
+[
+  {"order_id": 101, "customer": "Ali", "amount": 250},
+  {"order_id": 102, "customer": "Sara", "amount": 180}
+]
