@@ -38,11 +38,14 @@
 | 17 | Files, CSV, JSON, exceptions, and modules | In progress |
 | 18 | Interview strings and CSV anomaly finder | Upcoming |
 
-### CSV processing drill
+### Day 19: File-processing drills
 
-The [Day 19 CSV script](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/1.read_csv.py>) reads sample orders, totals valid amounts by customer, and writes valid and rejected rows to separate CSV files. It handles invalid amounts and missing inputs and imports the reusable conversion helper from `utils.py`.
+- [CSV processing](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/1.read_csv.py>) counts valid orders, totals amounts by customer, and writes clean and rejected rows to separate files. It imports `safe_int()` from `utils.py` and handles a missing input file.
+- [JSON orders](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/2.read_json.py>) loads a list of orders and sums their amounts.
+- [Exception handling](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/3.raise_and_finally.py>) raises and catches a `ValueError` for a negative amount and uses `finally` to report that validation ended.
+- [Path handling](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/4.pathlib_paths.py>) uses `pathlib` to find the input CSV alongside the script.
 
-Run the script from the Day 19 folder so it can find `0.data.csv`.
+Run the CSV and JSON drills from the Day 19 folder so they can find their sample inputs.
 
 ## SQL progress
 
