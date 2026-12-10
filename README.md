@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-fundamentals-3776AB?logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Focus-Data%20Engineering-6d5dfc">
-  <img src="https://img.shields.io/badge/Topics%20done-15%20of%2018-2EA44F">
+  <img src="https://img.shields.io/badge/Topics%20done-15%20of%2019-2EA44F">
   <img src="https://img.shields.io/badge/SQL-started-336791?logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/Status-active-5eead4">
 </p>
@@ -37,15 +37,7 @@
 | 16 | Hash-map patterns: complements, grouping, two-way mappings | In progress |
 | 17 | Files, CSV, JSON, exceptions, and modules | In progress |
 | 18 | Interview strings and CSV anomaly finder | Upcoming |
-
-### Day 19: File-processing drills
-
-- [CSV processing](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/1.read_csv.py>) counts valid orders, totals amounts by customer, and writes clean and rejected rows to separate files. It imports `safe_int()` from `utils.py` and handles a missing input file.
-- [JSON orders](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/2.read_json.py>) loads a list of orders and sums their amounts.
-- [Exception handling](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/3.raise_and_finally.py>) raises and catches a `ValueError` for a negative amount and uses `finally` to report that validation ended.
-- [Path handling](<Python/01.Python_Basics/19.Files, CSV, JSON, errors, modules/4.pathlib_paths.py>) uses `pathlib` to find the input CSV alongside the script.
-
-Run the CSV and JSON drills from the Day 19 folder so they can find their sample inputs.
+| 19 | CSV and JSON drills: validation, rejects, and file paths | In progress |
 
 ## SQL progress
 
