@@ -36,7 +36,7 @@
 | 15 | 2D arrays: bounds, traversal, rotation, spiral | ✅ Done |
 | 16 | Hash-map patterns: complements, grouping, two-way mappings | In progress |
 | 17 | Files, CSV, JSON, exceptions, and modules | In progress |
-| 18 | Interview strings and CSV anomaly finder | Upcoming |
+| 18 | Interview strings and [CSV anomaly finder](Python/01.Python_Basics/21.Review%20%2B%20Mini%20project%203%20finish%20%2B%20checkpoint/2.%20find_order_anomalies.py) for duplicate order IDs, missing customer IDs, negative amounts, and invalid amounts. The CSV scan takes O(n) time on average and O(n) extra space in the worst case, where n is the number of orders. | In progress |
 | 19 | CSV and JSON drills: validation, rejects, and file paths | In progress |
 
 ## SQL progress
@@ -71,6 +71,12 @@ python path/to/file.py
 ```
 
 Requires Python 3.
+
+Run the CSV Anomaly Finder from the repository root.
+
+```powershell
+python "Python/01.Python_Basics/21.Review + Mini project 3 finish + checkpoint/2. find_order_anomalies.py"
+```
 
 ## About me
 
