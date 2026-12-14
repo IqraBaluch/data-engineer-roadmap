@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-fundamentals-3776AB?logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Focus-Data%20Engineering-6d5dfc">
-  <img src="https://img.shields.io/badge/Topics%20done-18%20of%2019-2EA44F">
+  <img src="https://img.shields.io/badge/Topics%20done-19%20of%2019-2EA44F">
   <img src="https://img.shields.io/badge/SQL-started-336791?logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/Status-active-5eead4">
 </p>
@@ -36,7 +36,7 @@
 | 15 | 2D arrays: bounds, traversal, rotation, spiral | ✅ Done |
 | 16 | Hash-map patterns: complements, grouping, two-way mappings | ✅ Done |
 | 17 | Files, CSV, JSON, exceptions, and modules | ✅ Done |
-| 18 | Interview strings and [CSV anomaly finder](Python/01.Python_Basics/21.Review%20%2B%20Mini%20project%203%20finish%20%2B%20checkpoint/2.%20find_order_anomalies.py) for duplicate order IDs, missing customer IDs, negative amounts, and invalid amounts. The CSV scan takes O(n) time on average and O(n) extra space in the worst case, where n is the number of orders. | In progress |
+| 18 | Interview strings and [CSV anomaly finder](Python/01.Python_Basics/21.Review%20%2B%20Mini%20project%203%20finish%20%2B%20checkpoint/2.%20find_order_anomalies.py) for duplicate order IDs, missing customer IDs, negative amounts, and invalid amounts. The CSV scan takes O(n) time on average and O(n) extra space in the worst case, where n is the number of orders. | ✅ Done |
 | 19 | CSV and JSON drills: validation, rejects, and file paths | ✅ Done |
 
 ## SQL progress
