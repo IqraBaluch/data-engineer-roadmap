@@ -79,6 +79,7 @@ class Atm:
                 self.balance = self.balance - withdrae_amount
                 print("Withdrawl successful")
                 print("current balance is: ", self.balance)
+                self.menu() 
             
             else:
                 print("Insufficeint Balance")
