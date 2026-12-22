@@ -7,12 +7,19 @@ class MinStack:
         self.stack = []
         self.min_stack = []
 
-    def push(self,items):
-        self.stack.append(items)
+    def push(self,val):
+        self.stack.append(val)
+
+        if len(self.min_stack) == 0:
+            self.min_stack.append(val)
+        else:
+            self.min_stack.append(min(val, self.min_stack[-1])) 
       
     
     def pop(self):
-        return self.stack.pop()
+        self.stack.pop()
+        self.min_stack.pop()
+    
 
     def top(self):
         if len(self.stack) ==0:
@@ -21,32 +28,13 @@ class MinStack:
 
 
     def getMin(self):
-        if len(self.min_stack) == 0:
-            None
-        else:
-            min = min(self.stack)
-            self.min_stack.append(min)
+        return self.min_stack[-1]
 
 obj = MinStack()
-print("Top:",obj.top())
-pushhhh = obj.push(4)
-min_stack = obj.getMin()
-print("min stack",min_stack)
-print("Top:",obj.top())
-tops = obj.top()
-print(obj.stack)
-pushhhh = obj.push(5)
-tops = obj.top()
-print(obj.stack)
-pushhhh = obj.push(6)
-tops = obj.top()
-print(obj.stack)
-pushhhh = obj.push(8)
-tops = obj.top()
-print(obj.stack)
-pops = obj.pop()
-tops = obj.top()
-print(obj.stack)
-pops = obj.pop()
-tops = obj.top()
-print(obj.stack)
+obj.push(4)
+obj.push(6)
+obj.push(2)
+obj.push(8)
+obj.pop()
+obj.pop()
+print(obj.getMin())
