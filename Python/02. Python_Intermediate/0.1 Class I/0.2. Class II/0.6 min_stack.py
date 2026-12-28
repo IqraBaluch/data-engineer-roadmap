@@ -13,7 +13,8 @@ class MinStack:
         if len(self.min_stack) == 0:
             self.min_stack.append(val)
         else:
-            self.min_stack.append(min(val, self.min_stack[-1])) 
+           m = min(val, self.min_stack[-1])
+           self.min_stack.append(m)
       
     
     def pop(self):
